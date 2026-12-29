@@ -73,9 +73,8 @@ vi.mock('@/store/session', () => ({
   $gatewayState: mocks.gatewayState
 }))
 
-const { shouldNotify, startMcpHealthChecker, stopMcpHealthChecker, syncMcpServerConfigLogos } = await import(
-  './mcp-health'
-)
+const { shouldNotify, startMcpHealthChecker, stopMcpHealthChecker, syncMcpServerConfigLogos } =
+  await import('./mcp-health')
 const { clearAllMcpServerLogos, getMcpServerLogosForOwner } = await import('./mcp-server-logos')
 
 type Status = 'error' | 'needs-auth' | 'offline' | 'ok'
